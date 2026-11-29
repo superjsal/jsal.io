@@ -1,5 +1,84 @@
 [
   {
+    "version": "0.3.65",
+    "date": "2026-11-28",
+    "restart": true,
+    "changes": [
+      {
+        "kind": "new",
+        "part": "Dungeon guide",
+        "title": "A quest log inside dungeons",
+        "text": "Inside a dungeon, a small quest log shows each of your quests there, a line for each objective, with who drops what you need. You can move it wherever you like."
+      },
+      {
+        "kind": "new",
+        "part": "Dungeon guide",
+        "title": "A boss's sheet on the map",
+        "text": "Click a boss on the Dungeons map to open a sheet of its own beside it."
+      },
+      {
+        "kind": "better",
+        "part": "Professions",
+        "text": "Every recipe now says where to get it: the vendor and their price, the creature that drops it and how often, or the container it comes out of."
+      },
+      {
+        "kind": "better",
+        "part": "Professions",
+        "text": "Vendors who sell recipes for tokens, like Merchant's Favor, now show how many they want instead of only \"not for gold\"."
+      },
+      {
+        "kind": "better",
+        "part": "Professions",
+        "text": "Mining's leveling path now names the veins to mine at each skill and says where to smelt the ore for more points."
+      },
+      {
+        "kind": "better",
+        "part": "Gear plan",
+        "text": "A two-hander is now weighed against the one-hander and shield or off hand it would replace, and a dual wielder's one-hander against either hand."
+      },
+      {
+        "kind": "better",
+        "part": "Gear plan",
+        "text": "At 60, the dungeon run worth most to you now comes first, and Home's RUN NEXT shows what it's worth."
+      },
+      {
+        "kind": "fixed",
+        "part": "Gear plan",
+        "text": "Pieces that are really world drops no longer say Dire Maul, and pieces only one wing of Dire Maul drops now name that wing."
+      },
+      {
+        "kind": "better",
+        "part": "Home",
+        "text": "At 60, Ready now, RAID NIGHT and RUN NEXT now show what a level 60 does."
+      },
+      {
+        "kind": "fixed",
+        "part": "Professions",
+        "text": "Crafting orders no longer get stuck when two guildmates each missed one while the other was offline."
+      },
+      {
+        "kind": "fixed",
+        "part": "Flight bar",
+        "text": "The flight bar no longer lands at once when the taxi takes a moment to leave."
+      },
+      {
+        "kind": "fixed",
+        "part": "Crafting profit",
+        "text": "Crafting profit no longer stops saving auction prices when the shopping list is switched off."
+      },
+      {
+        "kind": "fixed",
+        "part": "Food reminder",
+        "text": "A reminder you switched off no longer comes back after Unlock Mode, and no longer shows there to be moved."
+      },
+      {
+        "kind": "better",
+        "part": "Dashboard",
+        "text": "Shorter, plainer words on Training, Dungeons, Guild Crafts, Games, Settings and the welcome."
+      }
+    ]
+  },
+  {
     "version": "0.3.64",
     "date": "2026-11-28",
     "restart": true,
