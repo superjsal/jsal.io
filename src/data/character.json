@@ -8,12 +8,12 @@
  "lastZone": "Riverglades",
  "lastSeen": "2026-11-23",
  "stats": {
-  "hours": 162,
-  "foes": 5745,
+  "hours": 163,
+  "foes": 5746,
   "quests": 671,
   "deaths": 38,
-  "miles": 1277,
-  "jumps": 27692
+  "miles": 1278,
+  "jumps": 27766
  },
  "levelMinutes": [
   26,
@@ -61,7 +61,7 @@
   682,
   279,
   413,
-  862
+  879
  ],
  "events": [
   {
@@ -153,11 +153,11 @@
  "spells": [
   [
    "Arcane Shot",
-   5376
+   5377
   ],
   [
    "Hunter's Mark",
-   4244
+   4245
   ],
   [
    "Summon Hawk",
