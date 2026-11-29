@@ -1,5 +1,42 @@
 [
   {
+    "version": "0.3.66",
+    "date": "2026-11-29",
+    "restart": false,
+    "changes": [
+      {
+        "kind": "better",
+        "part": "Gear plan",
+        "text": "Stat weights, best sets and raid consumables now come from WoWSims Forever's newest version, and the warlock and Retribution paladin weights were worked out again on its newest builds and gear."
+      },
+      {
+        "kind": "out",
+        "part": "Build Planner",
+        "text": "The Smite priest build for 60 is gone, as WoWSims Forever no longer has it."
+      },
+      {
+        "kind": "fixed",
+        "part": "Gear plan",
+        "text": "The Stormwind and Orgrimmar honor vendors no longer show old honor gear they don't sell. They now offer only the Premier pieces they really have."
+      },
+      {
+        "kind": "fixed",
+        "part": "Gear plan",
+        "text": "A starred two-hander no longer keeps its star once the one-hander and off hand you wear are as good together."
+      },
+      {
+        "kind": "better",
+        "part": "Professions",
+        "text": "Data from Forever's newest game build: Leatherworking's Centaur Hoofwarmers pattern is now listed, and Stormwind's mage portal trainer now shows prices."
+      },
+      {
+        "kind": "fixed",
+        "part": "Gear plan",
+        "text": "Pimgib's Collar now says it drops in Dire Maul: East, not only Dire Maul."
+      }
+    ]
+  },
+  {
     "version": "0.3.65",
     "date": "2026-11-28",
     "restart": true,
