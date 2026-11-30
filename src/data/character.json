@@ -61,7 +61,7 @@
   682,
   279,
   413,
-  879
+  881
  ],
  "events": [
   {
@@ -603,7 +603,7 @@
    ]
   }
  },
- "gearDate": "2026-11-29",
+ "gearDate": "2026-11-30",
  "portrait": "/img/play/vizdenia-render.png",
  "portraitKind": "render",
  "portraitSize": [
@@ -667,7 +667,7 @@
  "armory": {
   "race": "Night Elf",
   "itemLevel": null,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "attributes": [
    [
     "Health",
