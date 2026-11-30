@@ -4,7 +4,7 @@
  "level": 46,
  "guild": "retail too hard",
  "since": "2026-11-08",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "lastZone": "Riverglades",
  "lastSeen": "2026-11-23",
  "stats": {
@@ -12,8 +12,8 @@
   "foes": 5746,
   "quests": 671,
   "deaths": 38,
-  "miles": 1278,
-  "jumps": 27766
+  "miles": 1282,
+  "jumps": 27775
  },
  "levelMinutes": [
   26,
@@ -61,7 +61,7 @@
   682,
   279,
   413,
-  881
+  902
  ],
  "events": [
   {
