@@ -1,5 +1,43 @@
 [
   {
+    "version": "0.3.67",
+    "date": "2026-11-30",
+    "restart": false,
+    "changes": [
+      {
+        "kind": "new",
+        "part": "Gear plan",
+        "title": "Import a set from Wowhead",
+        "text": "Paste a link from Wowhead's gear planner and that set becomes your goal. Enchants and gems aren't kept."
+      },
+      {
+        "kind": "better",
+        "part": "Gear plan",
+        "text": "Every piece of a WoWSims set now shows, and a piece you can't get yet says what it takes, such as a profession level or a reputation."
+      },
+      {
+        "kind": "fixed",
+        "part": "Gear plan",
+        "text": "A WoWSims set no longer swaps out pieces you can't get yet without a word, and a piece you can't get yet is never offered as one to get now."
+      },
+      {
+        "kind": "better",
+        "part": "Gear plan",
+        "text": "Feral druids follow WoWSims Forever's newest Cat set, gear weights and raid consumables."
+      },
+      {
+        "kind": "fixed",
+        "part": "Gear plan",
+        "text": "A weapon's attack power in Cat and Bear form counts for Feral druids again."
+      },
+      {
+        "kind": "fixed",
+        "part": "Gear plan",
+        "text": "Alterac Valley's exalted rewards now show for the Horde too, and the Feralheart pieces say which cities sell them instead of a bare \"Vendor\"."
+      }
+    ]
+  },
+  {
     "version": "0.3.66",
     "date": "2026-11-29",
     "restart": false,
