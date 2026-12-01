@@ -8,7 +8,7 @@
  "lastZone": "Riverglades",
  "lastSeen": "2026-11-23",
  "stats": {
-  "hours": 163,
+  "hours": 164,
   "foes": 5746,
   "quests": 671,
   "deaths": 38,
@@ -61,7 +61,7 @@
   682,
   279,
   413,
-  903
+  940
  ],
  "events": [
   {
@@ -107,11 +107,11 @@
    16
   ],
   [
-   "Riverglades",
-   14
+   "Stormwind City",
+   15
   ],
   [
-   "Stormwind City",
+   "Riverglades",
    14
   ],
   [
@@ -603,7 +603,7 @@
    ]
   }
  },
- "gearDate": "2026-11-30",
+ "gearDate": "2026-12-01",
  "portrait": "/img/play/vizdenia-render.png",
  "portraitKind": "render",
  "portraitSize": [
@@ -667,7 +667,7 @@
  "armory": {
   "race": "Night Elf",
   "itemLevel": null,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "attributes": [
    [
     "Health",
