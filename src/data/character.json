@@ -4,16 +4,16 @@
  "level": 46,
  "guild": "retail too hard",
  "since": "2026-11-08",
- "updated": "2026-11-27",
+ "updated": "2026-11-30",
  "lastZone": "Riverglades",
  "lastSeen": "2026-11-23",
  "stats": {
-  "hours": 161,
-  "foes": 5745,
+  "hours": 164,
+  "foes": 5746,
   "quests": 671,
   "deaths": 38,
-  "miles": 1277,
-  "jumps": 27673
+  "miles": 1282,
+  "jumps": 27775
  },
  "levelMinutes": [
   26,
@@ -61,7 +61,7 @@
   682,
   279,
   413,
-  757
+  940
  ],
  "events": [
   {
@@ -107,11 +107,11 @@
    16
   ],
   [
-   "Riverglades",
-   14
+   "Stormwind City",
+   15
   ],
   [
-   "Stormwind City",
+   "Riverglades",
    14
   ],
   [
@@ -153,11 +153,11 @@
  "spells": [
   [
    "Arcane Shot",
-   5376
+   5377
   ],
   [
    "Hunter's Mark",
-   4244
+   4245
   ],
   [
    "Summon Hawk",
@@ -603,7 +603,7 @@
    ]
   }
  },
- "gearDate": "2026-11-28",
+ "gearDate": "2026-12-01",
  "portrait": "/img/play/vizdenia-render.png",
  "portraitKind": "render",
  "portraitSize": [
@@ -667,7 +667,7 @@
  "armory": {
   "race": "Night Elf",
   "itemLevel": null,
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "attributes": [
    [
     "Health",

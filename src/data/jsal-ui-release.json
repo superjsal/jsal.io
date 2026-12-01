@@ -1,11 +1,11 @@
 {
-  "version": "0.3.63",
-  "date": "2026-11-25",
+  "version": "0.3.67",
+  "date": "2026-12-01",
   "notes": [
-    "Professions: Fishing has its own tile, with the nearest water where no fish get away from you and your nearest trainer.",
-    "Horde characters are sent to Horde trainers, vendors and dungeons, and are no longer offered Alliance-only patterns, portals or gear.",
-    "Training Planner: your nearest trainer is one who teaches the spells you need, in your starting area or town, not always a capital.",
-    "Gear plan: one spec picker at the top sets both your weights and your At 60 set.",
-    "Quest rewards: when a quest lets you choose a reward, the biggest upgrade for you wears a gold crown, in the quest window, the quest log and the map."
+    "Gear plan: paste a link from Wowhead's gear planner to make that set your goal. Enchants and gems aren't kept.",
+    "Gear plan: every piece of a WoWSims set now shows, saying what it takes when you can't get it yet (a profession, a reputation). Before, those pieces were quietly swapped for something else.",
+    "Feral druids: the Gear plan follows WoWSims' newest Cat set, gear weights and raid consumables, and a weapon's attack power in Cat and Bear form counts again.",
+    "Gear plan: Alterac Valley's exalted rewards show for the Horde too, and the Feralheart pieces say which cities sell them.",
+    "And a few smaller fixes. Everything in this version: jsal.io/jsal-ui/updates"
   ]
 }
