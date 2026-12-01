@@ -1,5 +1,32 @@
 [
   {
+    "version": "0.3.69",
+    "date": "2026-12-01",
+    "restart": false,
+    "changes": [
+      {
+        "kind": "better",
+        "part": "Professions",
+        "text": "Recipes follow Blizzard's 1 December hotfixes: SAF-T Tabs and SAF-T Copper Bomb take Linen Cloth, Skywall Souffle takes one Small Egg and Mild Spices, and Pincer Bites takes Mild Spices."
+      },
+      {
+        "kind": "better",
+        "part": "Gear plan",
+        "text": "Priests and warlocks can be planned The Magician's Cord now, and every class Don Rodrigo's Band."
+      },
+      {
+        "kind": "fixed",
+        "part": "Gear plan",
+        "text": "Don Julio's Band and Don Rodrigo's Band can't be worn together any more, so the plan never picks both."
+      },
+      {
+        "kind": "better",
+        "part": "Gear plan",
+        "text": "Enhancement shamans now count Fire Damage, from WoWSims Forever's newest weights."
+      }
+    ]
+  },
+  {
     "version": "0.3.68",
     "date": "2026-12-01",
     "restart": false,
