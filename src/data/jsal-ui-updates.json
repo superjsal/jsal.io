@@ -1,5 +1,27 @@
 [
   {
+    "version": "0.3.68",
+    "date": "2026-12-01",
+    "restart": false,
+    "changes": [
+      {
+        "kind": "better",
+        "part": "Gear plan",
+        "text": "Protection warriors and paladins now weigh gear by WoWSims Forever's newest tank weights, so Dodge and Parry count for less than before."
+      },
+      {
+        "kind": "better",
+        "part": "Gear plan",
+        "text": "Every piece the honor vendors sell now says PvP, so you can tell it apart from gear you get from dungeons and quests."
+      },
+      {
+        "kind": "better",
+        "part": "Professions",
+        "text": "Trainers, vendors, quest drop chances and fishing catches now follow players' newest finds."
+      }
+    ]
+  },
+  {
     "version": "0.3.67",
     "date": "2026-11-30",
     "restart": false,
