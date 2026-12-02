@@ -8,12 +8,12 @@
  "lastZone": "Riverglades",
  "lastSeen": "2026-11-23",
  "stats": {
-  "hours": 164,
+  "hours": 166,
   "foes": 5746,
   "quests": 671,
   "deaths": 38,
-  "miles": 1282,
-  "jumps": 27775
+  "miles": 1289,
+  "jumps": 27798
  },
  "levelMinutes": [
   26,
@@ -61,7 +61,7 @@
   682,
   279,
   413,
-  985
+  1060
  ],
  "events": [
   {
@@ -108,11 +108,11 @@
   ],
   [
    "Stormwind City",
-   15
+   16
   ],
   [
    "Riverglades",
-   14
+   15
   ],
   [
    "Stranglethorn Vale",
@@ -603,7 +603,7 @@
    ]
   }
  },
- "gearDate": "2026-12-01",
+ "gearDate": "2026-12-02",
  "portrait": "/img/play/vizdenia-render.png",
  "portraitKind": "render",
  "portraitSize": [
@@ -615,7 +615,7 @@
  "attributes": [
   [
    "Health",
-   1902
+   2407
   ],
   [
    "Mana",
@@ -667,11 +667,11 @@
  "armory": {
   "race": "Night Elf",
   "itemLevel": null,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "attributes": [
    [
     "Health",
-    1902
+    2407
    ],
    [
     "Mana",
