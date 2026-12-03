@@ -1,5 +1,32 @@
 [
   {
+    "version": "0.3.70",
+    "date": "2026-12-02",
+    "restart": false,
+    "changes": [
+      {
+        "kind": "better",
+        "part": "Build Planner",
+        "text": "Priests now get WoWSims Forever's Holy build for 60, and the Disc build follows WoWSims' newest talents."
+      },
+      {
+        "kind": "better",
+        "part": "Endgame",
+        "text": "Restoration shamans: the Raid Night card now lists WoWSims' full raid consumables. Elemental shamans now take Greater Arcane Elixir."
+      },
+      {
+        "kind": "fixed",
+        "part": "Endgame",
+        "text": "Healers' Raid Night card no longer calls its fuller list \"Max DPS\": it says \"Max healing\"."
+      },
+      {
+        "kind": "better",
+        "part": "Professions",
+        "text": "Trainers, vendors and quest drop chances now follow players' newest finds."
+      }
+    ]
+  },
+  {
     "version": "0.3.69",
     "date": "2026-12-01",
     "restart": false,
