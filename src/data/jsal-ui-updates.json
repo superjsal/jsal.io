@@ -1,5 +1,47 @@
 [
   {
+    "version": "0.3.71",
+    "date": "2026-12-05",
+    "restart": false,
+    "changes": [
+      {
+        "kind": "better",
+        "part": "Gear plan",
+        "text": "Warlocks now get WoWSims Forever's five new sets for 60, one per build: Aff (Wrack) or SM/Ruin for Affliction, Demo (Fire Brand) or Demo (Shadow Brand) for Demonology, and Destro for Destruction. WoWSims' one pre-raid set for warlocks is gone."
+      },
+      {
+        "kind": "better",
+        "part": "Build Planner",
+        "text": "Each warlock build for 60 now uses the set WoWSims tests it with."
+      },
+      {
+        "kind": "better",
+        "part": "Gear plan",
+        "text": "Hunters and Enhancement shamans now follow WoWSims Forever's newest stat weights."
+      },
+      {
+        "kind": "better",
+        "part": "Endgame",
+        "text": "Hunters, mages, Elemental shamans and warriors: the Raid Night card now lists WoWSims' newest raid consumables."
+      },
+      {
+        "kind": "better",
+        "part": "Build Planner",
+        "text": "The hunters' SV Weave and MM builds and the rogues' Subtlety build for 60 now take WoWSims' newest talents. The Subtlety one is now called \"Subtlety Death Mark\"."
+      },
+      {
+        "kind": "fixed",
+        "part": "Build Planner",
+        "text": "Looking at a Balance druid's talents from another class, Dreamstate no longer shows the spell's own text: it reads at the planned rank, like every other talent."
+      },
+      {
+        "kind": "better",
+        "part": "Professions",
+        "text": "Trainers, vendors and quest drop chances now follow players' newest finds."
+      }
+    ]
+  },
+  {
     "version": "0.3.70",
     "date": "2026-12-02",
     "restart": false,
