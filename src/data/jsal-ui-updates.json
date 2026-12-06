@@ -6,7 +6,7 @@
     "changes": [
       {
         "kind": "fixed",
-        "part": "Dungeons",
+        "part": "Dungeon guide",
         "text": "The dungeon quest card had no way to close it. It has a close X now: closed, it stays away for the rest of that dungeon and comes back the next time you go in."
       }
     ]
