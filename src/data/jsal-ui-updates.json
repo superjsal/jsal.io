@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.3.72",
+    "date": "2026-12-06",
+    "restart": false,
+    "changes": [
+      {
+        "kind": "fixed",
+        "part": "Dungeons",
+        "text": "The dungeon quest card had no way to close it. It has a close X now: closed, it stays away for the rest of that dungeon and comes back the next time you go in."
+      }
+    ]
+  },
+  {
     "version": "0.3.71",
     "date": "2026-12-05",
     "restart": false,
